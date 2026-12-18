@@ -1,7 +1,7 @@
 import react from "./assets/react.svg"
 import { Hello } from "./Hello"
 import { person } from "./examples/modules"
-import { PersonView } from "./ProfileView/PersonView"
+import { PersonView } from "./profile-view/PersonView"
 import Image from "./Image"
 import ProfileImage from "./ProfileImage"
 import userProfile from "./assets/profile-image.jpg"
