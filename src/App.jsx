@@ -6,9 +6,6 @@ import Image from "./Image"
 import ProfileImage from "./ProfileImage"
 import userProfile from "./assets/profile-image.jpg"
 import GridExample from "./GridExample"
-import GridExample from "./GridExample"
-import GridExample from "./GridExample"
-import GridExample from "./GridExample"
 
 function App() {
   return (
