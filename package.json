@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vitee build",
     "lint": "eslint .",
     "preview": "vite preview",
     "test": "echo 'no tests set up yet.'; exit 1"
