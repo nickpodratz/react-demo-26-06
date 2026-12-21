@@ -12,7 +12,7 @@ export function PersonView({ person }) {
 
 function NameTitle({ name }){
     const fullName = `${name.first} ${name.last}`
-    return <h1 className="text-2xl pb-4 pt-2 text-purple-600">{fullName}</h1>
+    return <h1 className="text-2xl pb-4 pt-2">{fullName}</h1>
 }
 
 function AgeParagraph({ age }) {
